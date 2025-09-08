@@ -1,7 +1,6 @@
 # Lexigo
 
 [![Go Reference](https://pkg.go.dev/badge/github.com/webshrej/lexigo.svg)](https://pkg.go.dev/github.com/webshrej/lexigo)
-[![Go Report Card](https://goreportcard.com/badge/github.com/webshrej/lexigo)](https://goreportcard.com/report/github.com/webshrej/lexigo)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 **Lexigo** is a fast, extensible lexical analyzer (tokenizer) for Go and domain-specific languages.  
